@@ -113,7 +113,7 @@ permalink: /aiRethink/
   [XR Avatars; Edu, Coaches, Health](/xrAvatars) &nbsp; [Sensing Humans (Bio/Brain/Face/Movement/VR)](/bioBrainVR)<br>
 
 <!-- Researchers and Funders -->
-  <p><b>Researchers:</b><a href="/team/"> Steve DiPaola</a>, <a href="/team/">Vanessa Utz</a>, <a href="/team/">Rafael Arias Gonzalez</a>, <a href="/team/">Shannon Cuykendall</a></br>
+  <p><b>Researchers:</b><a href="/team/"> Steve DiPaola</a>, <a href="/team/">Reese Muntean</a>, <a href="/team/">Vanessa Utz</a>, <a href="/team/">Rafael Arias Gonzalez</a>, <a href="/team/">Shannon Cuykendall</a></br>
   <b>Funders:</b> SSHRC Insight Grant 2026–2030</p>
 
 <!-- Hook/Summary -->

@@ -2,15 +2,19 @@
 #  photo: rock.jpg
 #   tag
 #   info:
+- name: Dr. Reese Muntean 
+  photo: reese.jpg
+  tag: PostDoc <a href="https://www.reesemuntean.com/">site</a>
+  info: atRethink, Cogntive Science, Art
 
-- name: Shannon Cuykendall
+- name: Dr. Shannon Cuykendall
   photo: shannon.jpg
   tag: PostDoc <a href="https://shannoncuykendall.wordpress.com/">site</a>
   info: AI, Cogntive Science, Movement
   
-- name: Vanessa Utz
+- name: Dr. Vanessa Utz
   photo: vanessa.jpg  
-  tag: PhD,  <a href="https://www.vanessautz.com/">site</a>
+  tag: Postdoc Research Associate,  <a href="https://www.vanessautz.com/">site</a>
   info: AI, Cognitive Science, Climate
 
 - name: Meehae Song
@@ -31,6 +35,11 @@
   photo: angela.jpg
   tag: Masters,   <a href="https://www.linkedin.com/in/angelashenca/">site</a>
   info: AI, Design
+
+- name: TrianeTambay
+  photo: triane.jpg
+  tag: Masters,   <a href="https://www.trianetambay.com/">site</a>
+  info: Media Art, Artist Community Facilitation (Hennessy Lab)
   
 - name: Shumeng Dai
   photo: shumeng.jpg  
