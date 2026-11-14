@@ -110,7 +110,7 @@ permalink: /aiRethink/practice/
 
 <!-- Hero and Title -->
 <div class="rt-hero-block">
-  <img class="rt-hero-img" src="/assets/images/res/airethink-hero.png">
+  <img class="rt-hero-img" src="/assets/images/res/aiRethink-hero.png">
   <div class="rt-hero-text">
     <h1>AiRethink</h1>
     <p class="subtitle">A Community Answer to Corporate AI</p>
