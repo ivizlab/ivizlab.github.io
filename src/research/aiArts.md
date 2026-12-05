@@ -50,7 +50,7 @@ Our system allows for moving through a space where all is logged and users can j
 <img src="/assets/images/res/arte2.jpg" class="img-responsive" width="70%"/>
 
 These techniques have been used by many artists including much work in video and large scale multimedia art including with dancers, and art activism. See work with:
-[DANCE](https://1aha1.com/art/portfolio-items/floating-departures) .. and .. [Large Projection](https://1aha1.com/art/portfolio-items/body-as-border-traces-and-flows-of-connection/).
+[DANCE](https://6was9.org/art/portfolio-items/floating-departures) .. and .. [Large Projection](https://6was9.org/art/portfolio-items/body-as-border-traces-and-flows-of-connection/).
 <img src="/assets/images/res/artdance1.jpg" class="img-responsive" width="70%"/>
 <img src="/assets/images/res/artdance2.jpg" class="img-responsive" width="70%"/>
 <img src="/assets/images/res/arta1.jpg" class="img-responsive" width="70%"/>

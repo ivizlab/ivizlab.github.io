@@ -9,10 +9,11 @@ permalink: /dipaola/
 
 <center>
   <div style="display: flex; justify-content: center; align-items: center; gap: 20px; flex-wrap: nowrap;">
-    <a href="https://1aha1.com/art/" style="font-size: 4.0rem; text-decoration: none;">Art Site</a>
+    <a href="https://6was9.org/art/" style="font-size: 4.0rem; text-decoration: none;">Art Site</a>
     <span style="font-size: 2.0rem; font-weight: bold;">- - - - - &lt; go to &gt; - - - -</span>
     <a href="https://ivizlab.github.io/" style="font-size: 4.0rem; text-decoration: none;">Research Site</a>
   </div>
+
 
 
 <img src="/assets/images/people/steve2.jpg" class="img-responsive" width="30%" style="float: center" />
@@ -22,7 +23,7 @@ Steve DiPaola, active as an artist and a scientist, is a professor/researcher at
 
 ::
 
-[Publications](/publications) :: [News](/allnews) :: CV :: [Media](/media) :: [Art Exhibitions](https://1aha1.com/art/)
+[Publications](/publications) :: [News](/allnews) :: CV :: [Media](/media) :: [Art Exhibitions](https://6was9.org/art/)
 
 See Art Site or Research Site for more information.
 
@@ -44,6 +45,7 @@ sdipaola [at] sfu.ca
 Director, [iVizLab](/)  :: iViz Laboratory Surrey Campus: 2945
 
 
+
 <h4>CONTACT INFO</h4>
 iVizLab, School of Interactive Arts & Technology
 Simon Fraser University Surrey
@@ -53,3 +55,4 @@ Web: https://www.ivizlab.org
 Email: sdipaola (at) sfu (dot) ca
 
 Copyright 2024 iVizLab & Steve DiPaola | All Rights Reserved
+
